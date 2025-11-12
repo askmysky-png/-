@@ -1,0 +1,68 @@
+body {
+  background-color: #0D0D0D;
+  color: #00FFFF;
+  font-family: '微軟正黑體', Century-Gothic;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #111;
+  padding: 1em;
+  text-align: center;
+  box-shadow: 0 0 10px #00FFFF;
+}
+
+nav a {
+  color: #39FF14;
+  margin: 0 1em;
+  text-decoration: none;
+}
+
+.hero, .heatmap, .watchlist {
+  padding: 2em;
+  text-align: center;
+}
+
+.btn-glow {
+  display: inline-block;
+  padding: 1em 2em;
+  background-color: #111;
+  color: #00FFFF;
+  border: 1px solid #00FFFF;
+  text-decoration: none;
+  box-shadow: 0 0 10px #00FFFF;
+  transition: all 0.3s ease;
+}
+.btn-glow:hover {
+  background-color: #00FFFF;
+  color: #000;
+}
+
+input, button {
+  padding: 0.5em;
+  margin: 0.5em;
+  border: none;
+  border-radius: 5px;
+}
+input {
+  width: 200px;
+}
+button {
+  background-color: #39FF14;
+  color: #000;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  color: #39FF14;
+}
+
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #111;
+  color: #666;
+}
